@@ -26,7 +26,7 @@ requires-dist = [
     { name = "anthropic", specifier = ">=2.3.0" },
     { name = "django", specifier = ">=6.1.2" },
     { name = "django-environ", specifier = ">=0.14.0" },
-    { name = "gunicorn", specifier = ">=26.2.0" },
+    { name = "gunicorn", specifier = ">=27.0.1" },
     { name = "pillow", specifier = ">=13.0.0" },
     { name = "psycopg", extras = ["binary"], specifier = ">=3.3.6" },
     { name = "pydantic", specifier = ">=2.14.2" },
